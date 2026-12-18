@@ -1,0 +1,47 @@
+APP_NAME = "Taxi Booking System"
+
+NAVY = "#172b4d"
+NAVY_DARK = "#101f37"
+NAVY_LIGHT = "#b8c7dc"
+NAVY_BORDER = "#334b6e"
+YELLOW = "#f6c445"
+YELLOW_HOVER = "#eab52e"
+PAGE_BACKGROUND = "#f4f6fa"
+WHITE = "#ffffff"
+TEXT = "#17243a"
+MUTED = "#6b7890"
+BORDER = "#e1e7f0"
+ERROR = "#b83b4b"
+DANGER_HOVER = "#a42d3d"
+SUCCESS = "#237a5b"
+BUTTON_HOVER = "#f0f3f8"
+TABLE_HEADING = "#f3f6fa"
+TABLE_SELECTED = "#e5edf8"
+CHART_BACKGROUND = "#f7f9fc"
+CHART_AXIS = "#d8e0eb"
+ACCENT = "#3f73c8"
+ACCENT_SOFT = "#eaf1fc"
+SUCCESS_SOFT = "#e9f5ef"
+ERROR_SOFT = "#fff0f1"
+SIDEBAR_MUTED = "#9baec8"
+CARD_RADIUS = 12
+
+import sys
+
+FONT_FAMILY = "Helvetica Neue" if sys.platform == "darwin" else "Segoe UI"
+FONT_SMALL = (FONT_FAMILY, 10)
+FONT_BODY = (FONT_FAMILY, 11)
+FONT_BODY_BOLD = (FONT_FAMILY, 11, "bold")
+FONT_LINK = (FONT_FAMILY, 10, "underline")
+FONT_SUBTITLE = (FONT_FAMILY, 12)
+FONT_TITLE = (FONT_FAMILY, 21, "bold")
+FONT_HERO = (FONT_FAMILY, 23, "bold")
+FONT_LOGO = (FONT_FAMILY, 18, "bold")
+FONT_SIDEBAR_LOGO = (FONT_FAMILY, 14, "bold")
+FONT_METRIC = (FONT_FAMILY, 26, "bold")
+FONT_LARGE_VALUE = (FONT_FAMILY, 19, "bold")
+FONT_CHART = (FONT_FAMILY, 9)
+FONT_CHART_BOLD = (FONT_FAMILY, 9, "bold")
+
+CONTENT_WIDTH = 460
+SIDEBAR_WIDTH = 228
